@@ -1,0 +1,64 @@
+[      77ms] [ERROR] ./src/lib/prompts/generation.tsx:45:60
+Parsing ecmascript source code failed
+  43 | - Buttons must not look like `bg-blue-500 hover:bg-blue-600`. Use the chosen palette's darkest/lightest contrast pair, a gradient, or an outline style with hover fill
+  44 | - Use `font-black`, `font-extrabold`, or `tracking-tight`/`tracking-tighter` on headings to create character
+> 45 | - Prefer ring/border treatments or large shadows (`shadow-2xl`, colored shadows like `shadow-violet-500/50`) over generic `shadow-md`
+     |                                                            ^
+  46 | - Use `uppercase text-xs tracking-widest` for labels and category tags to add refinement
+  47 | 
+  48 | ## Component quality
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     227ms] [ERROR] ./src/lib/prompts/generation.tsx:45:60
+Parsing ecmascript source code failed
+  43 | - Buttons must not look like `bg-blue-500 hover:bg-blue-600`. Use the chosen palette's darkest/lightest contrast pair, a gradient, or an outline style with hover fill
+  44 | - Use `font-black`, `font-extrabold`, or `tracking-tight`/`tracking-tighter` on headings to create character
+> 45 | - Prefer ring/border treatments or large shadows (`shadow-2xl`, colored shadows like `shadow-violet-500/50`) over generic `shadow-md`
+     |                                                            ^
+  46 | - Use `uppercase text-xs tracking-widest` for labels and category tags to add refinement
+  47 | 
+  48 | ## Component quality
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     261ms] [ERROR] ./src/lib/prompts/generation.tsx:45:60
+Parsing ecmascript source code failed
+  43 | - Buttons must not look like `bg-blue-500 hover:bg-blue-600`. Use the chosen palette's darkest/lightest contrast pair, a gradient, or an outline style with hover fill
+  44 | - Use `font-black`, `font-extrabold`, or `tracking-tight`/`tracking-tighter` on headings to create character
+> 45 | - Prefer ring/border treatments or large shadows (`shadow-2xl`, colored shadows like `shadow-violet-500/50`) over generic `shadow-md`
+     |                                                            ^
+  46 | - Use `uppercase text-xs tracking-widest` for labels and category tags to add refinement
+  47 | 
+  48 | ## Component quality
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[   30341ms] [ERROR] ./src/lib/prompts/generation.tsx:45:60
+Parsing ecmascript source code failed
+  43 | - Buttons must not look like `bg-blue-500 hover:bg-blue-600`. Use the chosen palette's darkest/lightest contrast pair, a gradient, or an outline style with hover fill
+  44 | - Use `font-black`, `font-extrabold`, or `tracking-tight`/`tracking-tighter` on headings to create character
+> 45 | - Prefer ring/border treatments or large shadows (`shadow-2xl`, colored shadows like `shadow-violet-500/50`) over generic `shadow-md`
+     |                                                            ^
+  46 | - Use `uppercase text-xs tracking-widest` for labels and category tags to add refinement
+  47 | 
+  48 | ## Component quality
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
