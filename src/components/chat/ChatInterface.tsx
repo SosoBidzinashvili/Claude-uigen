@@ -19,7 +19,7 @@ export function ChatInterface() {
   return (
     <div className="flex flex-col h-full p-4 overflow-hidden">
       <div ref={scrollAreaRef} className="flex-1 overflow-y-auto flex flex-col">
-        <div className="pr-4 flex-1 flex flex-col">
+        <div className="pr-4 flex-1 flex flex-col overflow-hidden">
           <MessageList messages={messages} isLoading={status === "streaming"} />
         </div>
       </div>
